@@ -1,0 +1,26 @@
+<input
+  type="text"
+  placeholder="Search by title"
+  [(ngModel)]="searchTerm"
+  (ngModelChange)="searchTerm.set($event); currentPage.set(1)"
+/>
+@if (posts().length > 0) {
+    <ul>
+      @for (post of posts(); track post.id) {
+        <li>
+          <strong>{{ post.title }}</strong>
+          <a [href]="post.url" target="_blank" rel="noopener noreferrer">Read more...</a>
+        </li>
+      }
+    </ul>
+  } @else {
+    <p>No results</p>
+  }
+
+<div class="pagination">
+    <button (click)="goToPage(currentPage() - 1)" [disabled]="currentPage() <= 1">Back</button>
+
+    <span>Page {{ currentPage() }} / {{ totalPages() }}</span>
+
+    <button type="button" (click)="goToPage(currentPage() + 1)" [disabled]="currentPage() >= totalPages()">Forward</button>
+</div>
