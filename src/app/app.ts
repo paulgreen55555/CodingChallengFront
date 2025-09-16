@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { PostListComponent } from "./post-list/post-list";
+import { PostListComponent } from "./components/post-list/post-list.component";
 import { CommonModule } from '@angular/common';
 
 @Component({

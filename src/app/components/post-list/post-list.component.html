@@ -19,8 +19,6 @@
 
 <div class="pagination">
     <button (click)="goToPage(currentPage() - 1)" [disabled]="currentPage() <= 1">Back</button>
-
     <span>Page {{ currentPage() }} / {{ totalPages() }}</span>
-
     <button type="button" (click)="goToPage(currentPage() + 1)" [disabled]="currentPage() >= totalPages()">Forward</button>
 </div>

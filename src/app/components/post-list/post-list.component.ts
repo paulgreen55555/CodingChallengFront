@@ -10,8 +10,8 @@ import { FormsModule } from '@angular/forms';
     CommonModule,
     FormsModule
   ],
-  templateUrl: './post-list.html',
-  styleUrl: './post-list.css'
+  templateUrl: './post-list.component.html',
+  styleUrl: './post-list.component.css'
 })
 
 export class PostListComponent {
